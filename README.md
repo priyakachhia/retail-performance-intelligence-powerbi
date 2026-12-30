@@ -10,19 +10,20 @@ An end-to-end business intelligence project that transforms synthetic retail tra
 
 ### 1. Executive Overview
 
-![Executive Overview — Power BI dashboard](assets/screenshots/executive-overview.png)
+
+![Executive Overview](screenshots/executive-overview.png)
 
 A consolidated management view of net sales, total orders, gross profit, weighted gross margin, monthly sales/profit trends, and year-over-year sales growth.
 
 ### 2. Product Profitability Intelligence
 
-![Product Profitability Intelligence — Power BI dashboard](assets/screenshots/product-profitability.png)
+![Product Profitability Intelligence](screenshots/product-profitability.png)
 
 A product-level investigation workspace for top-selling products, gross margin by category, category-relative margin gaps, and candidates for profitability review.
 
 ### 3. Store & Channel Performance
 
-![Store and Channel Performance — Power BI dashboard](assets/screenshots/store-channel-performance.png)
+![Store & Channel Performance](screenshots/store-channel-performance.png)
 
 Comparison of online and physical sales, channel margins, country-level physical sales, high-performing stores, and store-level profitability.
 
